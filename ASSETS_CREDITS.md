@@ -1,6 +1,6 @@
 # Artwork Credits & Asset Licenses
 
-`src/main/resources/logo.png` (1024 × 1024) and `docs/cover_16x10.png` (1600 × 1000) are static rendered cover images for **Choco Mocha Core**.
+`src/main/resources/logo.png` (256 × 256) and `docs/cover_16x10.png` (1600 × 1000) are static rendered cover images for **Choco Mocha Core**.
 
 The MIT License in [LICENSE](LICENSE) applies to the source code and non-character project files only. It does **not** cover the two cover images containing the character **"是哦里冻喵" © CCB**.
 
