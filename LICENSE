@@ -1,9 +1,15 @@
-MIT License
-
+Choco Mocha Multi-License
 Copyright (c) 2026 oritong
 
+This project uses separate licenses for different components:
+
+======================================================================
+1. SOURCE CODE — MIT License
+======================================================================
+Applies to all source code files (e.g., .java, .kt, build scripts).
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
+of the source code and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
@@ -19,3 +25,50 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+======================================================================
+2. IN-GAME TEXTURES & ASSETS — CC BY-NC 4.0
+======================================================================
+Applies to all in-game textures, pixel art, models, and asset files located
+under the mod's assets directory (excluding promotional artwork in Section 3).
+
+Licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+License (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/
+- Attribution: You must give appropriate credit to oritong.
+- NonCommercial: You may NOT use these assets for commercial purposes.
+- Modpack Exception: Including this mod (and its bundled in-game textures and
+  assets) in ANY modpack — whether hosted on CurseForge, non-CurseForge modpack
+  websites/platforms, or distributed directly — is explicitly permitted and will
+  NOT be treated as a violation of the NonCommercial clause (even if the hosting
+  platform provides standard creator rewards), STRICTLY PROVIDED THAT the
+  modpack complies with the cloud-drive prohibition in Section 4.
+
+======================================================================
+3. COVER ART, LOGO & PROMOTIONAL MEDIA — All Rights Reserved (PROHIBITED)
+======================================================================
+Applies to the mod icon/logo, cover images, banners, 3D renders, character/
+fursona artwork, and all promotional media on project pages.
+
+All Rights Reserved. Copyright (c) 2026 oritong.
+You may NOT copy, download, redistribute, edit, trace, re-upload, use in
+other projects, or use for AI training any cover art, logo, or promotional
+renders without explicit prior written permission from the author.
+
+======================================================================
+4. COMPILED .JAR & MODPACK DISTRIBUTION RULES
+======================================================================
+Applies to the official compiled .jar releases of this mod (which bundle the
+assets above):
+- Modpacks (CurseForge & Non-CurseForge): You may include this mod in modpacks
+  hosted on CurseForge or any other non-CurseForge modpack websites/platforms
+  (e.g., Modrinth, Technic, FTB, GitHub, etc.).
+- Direct Distribution (Strictly Conditional): You may directly bundle the
+  unmodified .jar file inside a modpack for distribution, STRICTLY PROVIDED
+  THAT the modpack is NOT uploaded to, hosted on, or distributed through any
+  cloud storage or file-hosting drive (including, but not limited to, Google
+  Drive, Mega, MediaFire, Baidu Netdisk, Quark Netdisk, 123Pan, etc.) — simply
+  because the author strongly hates cloud drives. Any violation automatically
+  and immediately terminates this permission (including the Modpack Exception
+  in Section 2).
+- Standalone Re-uploads: Re-uploading this mod as a standalone file to other
+  websites or platforms without permission is prohibited.

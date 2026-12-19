@@ -60,8 +60,12 @@ public final class ExampleMod {
 
 ### 许可与素材声明
 
-- 源代码采用 **MIT License** 开源，详见 [LICENSE](LICENSE)。
-- 模组封面图 `src/main/resources/logo.png` 与 `docs/cover_16x10.png` 含定制角色形象 **「是哦里冻喵」© CCB**，保留相关权利，不适用代码的 MIT 许可。完整素材来源与授权说明见 [ASSETS_CREDITS.md](ASSETS_CREDITS.md)。
+本项目采用 **Choco Mocha Multi-License** 分组件许可，完整条款见 [LICENSE](LICENSE)：
+
+- **源代码**：采用 **MIT License** 开源（适用于 `.java`、构建脚本等源码文件）。
+- **游戏内贴图与资源（`assets/`）**：采用 **CC BY-NC 4.0** 协议（需署名 `oritong`，禁止商用；整合包收录适用条款 2 豁免，但须严格遵守条款 4 的网盘禁令）。
+- **封面图、图标与宣传素材**：**保留所有权利（All Rights Reserved）**，禁止未经书面许可复制、再分发、修改、描图、转载、用于其他项目或 AI 训练；其中 `src/main/resources/logo.png` 与 `docs/cover_16x10.png` 含定制角色形象 **「是哦里冻喵」© CCB**，完整素材来源与授权说明见 [ASSETS_CREDITS.md](ASSETS_CREDITS.md)。
+- **成品 `.jar` 与整合包分发**：允许在 CurseForge、Modrinth、Technic、FTB、GitHub 等整合包平台收录，或直接打包未修改的 `.jar` 分发整合包，但**严禁通过任何网盘/云存储（如百度网盘、夸克网盘、123云盘、Google Drive、Mega、MediaFire 等）托管或分发**，且禁止未经许可单独转载 `.jar`。
 
 ---
 
@@ -119,5 +123,9 @@ Output JARs are generated in `build/libs/`.
 
 ### License & Artwork Notice
 
-- Source code is licensed under the **MIT License** (see [LICENSE](LICENSE)).
-- The cover renders (`src/main/resources/logo.png` and `docs/cover_16x10.png`) depict the custom character **"是哦里冻喵" © CCB** and are **not** covered by the MIT License. See [ASSETS_CREDITS.md](ASSETS_CREDITS.md) for full asset provenance and license terms.
+This project is licensed under the **Choco Mocha Multi-License** (see [LICENSE](LICENSE) for full terms):
+
+- **Source Code**: Licensed under the **MIT License**.
+- **In-Game Textures & Assets (`assets/`)**: Licensed under **CC BY-NC 4.0** (attribution to `oritong`, non-commercial; includes a Modpack Exception subject to the cloud-drive prohibition in Section 4).
+- **Cover Art, Logo & Promotional Media**: **All Rights Reserved** — copying, redistribution, editing, tracing, re-uploading, reuse in other projects, or AI training is prohibited without prior written permission. The cover renders (`src/main/resources/logo.png` and `docs/cover_16x10.png`) depict the custom character **"是哦里冻喵" © CCB**; see [ASSETS_CREDITS.md](ASSETS_CREDITS.md) for full asset provenance and license terms.
+- **Compiled `.jar` & Modpack Distribution**: Allowed in modpacks on CurseForge and non-CurseForge modpack platforms (Modrinth, Technic, FTB, GitHub, etc.) or direct unmodified bundling, strictly provided the modpack is **not** hosted on or distributed through any cloud storage/file-hosting drive. Standalone re-uploads without permission are prohibited.
