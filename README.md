@@ -1,5 +1,7 @@
 # Choco Mocha Core
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 ![Choco Mocha Core](docs/cover_16x10.png)
 
 [**中文说明**](#中文说明) | [**English Description**](#english-description)
@@ -68,7 +70,7 @@ public final class ExampleMod {
 - **游戏内贴图与资源（`assets/`）**：采用 **CC BY-NC 4.0** 协议（需署名 `oritong`，禁止商用；整合包收录适用条款 2 豁免，但须严格遵守条款 4 的网盘禁令）。
 - **封面图、图标与宣传素材**：**保留所有权利（All Rights Reserved）**，禁止未经书面许可复制、再分发、修改、描图、转载、用于其他项目或 AI 训练；在署名 `oritong` 并附官方页面链接的前提下，允许在非商业介绍/评测/游玩视频与图文内容中原样展示。其中 `src/main/resources/logo.png` 与 `docs/cover_16x10.png` 含定制角色形象 **「是哦里冻喵」© CCB**，完整素材来源与授权说明见 [ASSETS_CREDITS.md](ASSETS_CREDITS.md)。
 - **成品 `.jar` 与整合包分发**：允许在 CurseForge、Modrinth、Technic、FTB、GitHub 等整合包平台收录，或直接打包未修改的 `.jar` 分发整合包，但**严禁通过任何网盘/云存储（如百度网盘、夸克网盘、123云盘、Google Drive、Mega、MediaFire 等）托管或分发**，且禁止未经许可单独转载 `.jar`。
-- **第三方组件、移植与特别条款**：封面场景中的第三方 CC0 可颂资产等见 [ASSETS_CREDITS.md](ASSETS_CREDITS.md)（按条款 5 从严原则适用）；停更或超 6 个月未更新可依条款 6 自由移植（须沿用本协议且不含第 3 条宣传图），维护期向前移植及特殊授权请联系 `oritong@outlook.com`。另见条款 8“混蛋条款（Don't Be a Jerk）”与条款 7 版本/语言说明。
+- **第三方组件、移植与特别条款**：封面场景中的第三方 CC0 可颂资产等见 [ASSETS_CREDITS.md](ASSETS_CREDITS.md)（按条款 5 从严原则适用）；停更或超 6 个月未更新可依条款 6 自由移植（须沿用本协议且不含第 3 条宣传图），维护期向后移植（降版本移植）及特殊授权请联系 `oritong@outlook.com`。另见条款 8“混蛋条款（Don't Be a Jerk）”与条款 7 版本/语言说明。
 
 ---
 
