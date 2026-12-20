@@ -3,9 +3,10 @@ package com.oritong.chocomocha_core;
 import com.oritong.chocomocha_core.api.platform.ChocoPlatform;
 import com.oritong.chocomocha_core.api.platform.PlatformServices;
 import com.oritong.chocomocha_core.platform.forge.ForgeCoreBootstrap;
-import com.oritong.chocomocha_core.platform.forge.ForgePlatformServices;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.ModContainer;
+import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -20,10 +21,8 @@ public final class ChocoMochaCore {
 
     public ChocoMochaCore() {
         IEventBus modBus = FMLJavaModLoadingContext.get().getModEventBus();
-        if (!ChocoPlatform.isBound()) {
-            ChocoPlatform.bind(new ForgePlatformServices());
-        }
-        ForgeCoreBootstrap.initCore(modBus);
+        ModContainer container = ModLoadingContext.get().getActiveContainer();
+        ForgeCoreBootstrap.initCore(modBus, container);
         modBus.addListener(this::commonSetup);
     }
 

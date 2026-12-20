@@ -15,15 +15,22 @@ public final class ClientHelper {
     }
 
     public static Optional<Player> player() {
-        return Optional.ofNullable(Minecraft.getInstance().player);
+        Minecraft mc = Minecraft.getInstance();
+        return mc == null ? Optional.empty() : Optional.ofNullable(mc.player);
     }
 
     public static boolean isClientThread() {
-        return Minecraft.getInstance().isSameThread();
+        Minecraft mc = Minecraft.getInstance();
+        return mc != null && mc.isSameThread();
     }
 
     public static void execute(Runnable task) {
-        Minecraft.getInstance().execute(Objects.requireNonNull(task, "task must not be null"));
+        Objects.requireNonNull(task, "task must not be null");
+        Minecraft mc = Minecraft.getInstance();
+        if (mc == null) {
+            throw new IllegalStateException("Minecraft client instance is not available");
+        }
+        mc.execute(task);
     }
 
     public static boolean isShiftDown() {

@@ -11,5 +11,5 @@ import java.util.function.Supplier;
 public interface RegistryEntry<T> extends Supplier<T> {
     ResourceLocation id();
 
-    ResourceKey<?> key();
+    ResourceKey<? super T> key();
 }

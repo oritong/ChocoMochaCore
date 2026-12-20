@@ -8,21 +8,21 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 
-import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
+import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Supplier;
 
 /**
- * Forge {@link DeferredRegister}-backed {@link ModRegistry}.
+ * Forge 1.20.1 {@link DeferredRegister}-backed {@link ModRegistry}.
  */
 public final class ForgeModRegistry<T> implements ModRegistry<T> {
     private final String modId;
     private final DeferredRegister<T> deferredRegister;
-    private final List<RegistryEntry<? extends T>> entries = new ArrayList<>();
+    private final List<RegistryEntry<? extends T>> entries = new CopyOnWriteArrayList<>();
     private final AtomicBoolean registered = new AtomicBoolean(false);
 
     public ForgeModRegistry(String modId, ResourceKey<? extends Registry<T>> registryKey) {
@@ -42,8 +42,8 @@ public final class ForgeModRegistry<T> implements ModRegistry<T> {
     public <I extends T> RegistryEntry<I> register(String name, Supplier<? extends I> factory) {
         Objects.requireNonNull(name, "name must not be null");
         Objects.requireNonNull(factory, "factory must not be null");
-        RegistryObject<I> object = deferredRegister.register(name, factory);
-        RegistryEntry<I> entry = new ForgeRegistryEntry<>(object);
+        RegistryObject<I> holder = deferredRegister.register(name, factory);
+        RegistryEntry<I> entry = new ForgeRegistryEntry<>(holder);
         entries.add(entry);
         return entry;
     }
@@ -62,8 +62,8 @@ public final class ForgeModRegistry<T> implements ModRegistry<T> {
         if (modBus == null) {
             registered.set(false);
             throw new IllegalStateException(
-                "No Forge mod event bus bound for modId '" + modId
-                    + "'. Call ForgeCoreBootstrap.registerMod(modId, modBus) first."
+                "No Forge mod event bus bound for mod '" + modId
+                    + "'. Call ForgeCoreBootstrap.registerMod(modId, modBus, container) during mod construction."
             );
         }
         deferredRegister.register(modBus);

@@ -1,6 +1,7 @@
 package com.oritong.chocomocha_core.api.platform;
 
 import java.util.Objects;
+import java.util.ServiceLoader;
 
 /**
  * Global entry point for accessing the active {@link PlatformServices}.
@@ -27,10 +28,17 @@ public final class ChocoPlatform {
 
     public static PlatformServices services() {
         PlatformServices current = services;
-        if (current == null) {
-            throw new IllegalStateException("Platform has not been initialized");
+        if (current != null) {
+            return current;
         }
-        return current;
+        synchronized (ChocoPlatform.class) {
+            if (services == null) {
+                services = ServiceLoader.load(PlatformServices.class, PlatformServices.class.getClassLoader())
+                    .findFirst()
+                    .orElseThrow(() -> new IllegalStateException("No PlatformServices implementation registered"));
+            }
+            return services;
+        }
     }
 
     static synchronized void resetForTests() {

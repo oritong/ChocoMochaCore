@@ -95,7 +95,7 @@ class ChocoRegistriesTest {
                 }
 
                 @Override
-                public ResourceKey<?> key() {
+                public ResourceKey<? super I> key() {
                     return null;
                 }
 

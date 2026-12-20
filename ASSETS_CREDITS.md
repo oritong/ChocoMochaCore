@@ -2,7 +2,7 @@
 
 `src/main/resources/logo.png` (256 × 256) and `docs/cover_16x10.png` (1600 × 1000) are static rendered cover images for **Choco Mocha Core**.
 
-This project uses the **Choco Mocha Multi-License** in [LICENSE](LICENSE): Section 1 (MIT License) applies to source code only, Section 2 (CC BY-NC 4.0) applies to in-game assets, and Section 3 (**All Rights Reserved**) applies to all cover art, logos, and promotional media. The two cover images below also depict the custom character **"是哦里冻喵" © CCB** and are strictly prohibited from unauthorized copying, redistribution, editing, reuse, or AI training.
+This project uses the **Choco Mocha Multi-License v1.0** (effective 2026-12-20; see [LICENSE](LICENSE) and [online bilingual text](https://oritong.github.io/#/wiki/choco-mocha/multi-license)): Section 1 (**MIT + NO CLAUDE License, `MITNC-1.0` / `LicenseRef-MITNC-1.0`**) applies to source code and `data/` files only, Section 2 (**CC BY-NC 4.0**) applies to in-game `assets/`, and Section 3 (**All Rights Reserved**) applies to all cover art, logos, and promotional media (with a limited non-commercial showcase & review exception for unmodified display with attribution and official link). The two cover images below also depict the custom character **"是哦里冻喵" © CCB** and are strictly prohibited from unauthorized copying, redistribution, editing, tracing, reuse, or AI training.
 
 ## Character Attribution
 

@@ -12,6 +12,9 @@ import java.util.Objects;
  * Forge 1.20.1 implementation of {@link PlatformServices}.
  */
 public final class ForgePlatformServices implements PlatformServices {
+    public ForgePlatformServices() {
+    }
+
     @Override
     public String loaderName() {
         return "Forge";

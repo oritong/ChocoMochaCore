@@ -15,8 +15,9 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class ApiBoundaryTest {
     @Test
     void apiPackageContainsNoLoaderSpecificImports() throws IOException {
-        Path apiRoot = Path.of("src/main/java/com/oritong/chocomocha_core/api");
-        assertTrue(Files.isDirectory(apiRoot), "API directory should exist");
+        Path projectRoot = Path.of(System.getProperty("chocomocha.projectDir", "."));
+        Path apiRoot = projectRoot.resolve("src/main/java/com/oritong/chocomocha_core/api");
+        assertTrue(Files.isDirectory(apiRoot), "API directory should exist: " + apiRoot.toAbsolutePath());
 
         List<Path> javaFiles;
         try (Stream<Path> walk = Files.walk(apiRoot)) {

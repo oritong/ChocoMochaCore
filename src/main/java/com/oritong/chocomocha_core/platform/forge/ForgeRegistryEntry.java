@@ -8,7 +8,7 @@ import net.minecraftforge.registries.RegistryObject;
 import java.util.Objects;
 
 /**
- * Forge {@link RegistryObject}-backed {@link RegistryEntry}.
+ * Forge 1.20.1 {@link RegistryObject}-backed {@link RegistryEntry}.
  */
 public final class ForgeRegistryEntry<T> implements RegistryEntry<T> {
     private final RegistryObject<T> handle;
@@ -28,7 +28,7 @@ public final class ForgeRegistryEntry<T> implements RegistryEntry<T> {
     }
 
     @Override
-    public ResourceKey<?> key() {
+    public ResourceKey<? super T> key() {
         return handle.getKey();
     }
 }
