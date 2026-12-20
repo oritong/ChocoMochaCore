@@ -38,7 +38,7 @@ public final class ChocoRegistries {
         }
         synchronized (ChocoRegistries.class) {
             if (factory == null) {
-                factory = ServiceLoader.load(ModRegistryFactory.class)
+                factory = ServiceLoader.load(ModRegistryFactory.class, ModRegistryFactory.class.getClassLoader())
                     .findFirst()
                     .orElseThrow(() -> new IllegalStateException("No ModRegistryFactory implementation registered"));
             }

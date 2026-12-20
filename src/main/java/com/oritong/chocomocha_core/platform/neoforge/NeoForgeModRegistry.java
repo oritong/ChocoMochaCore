@@ -8,11 +8,11 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
+import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Supplier;
 
@@ -22,7 +22,7 @@ import java.util.function.Supplier;
 public final class NeoForgeModRegistry<T> implements ModRegistry<T> {
     private final String modId;
     private final DeferredRegister<T> deferredRegister;
-    private final List<RegistryEntry<? extends T>> entries = new ArrayList<>();
+    private final List<RegistryEntry<? extends T>> entries = new CopyOnWriteArrayList<>();
     private final AtomicBoolean registered = new AtomicBoolean(false);
 
     public NeoForgeModRegistry(String modId, ResourceKey<? extends Registry<T>> registryKey) {

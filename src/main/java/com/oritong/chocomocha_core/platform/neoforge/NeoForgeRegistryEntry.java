@@ -28,7 +28,7 @@ public final class NeoForgeRegistryEntry<R, T extends R> implements RegistryEntr
     }
 
     @Override
-    public ResourceKey<?> key() {
+    public ResourceKey<? super T> key() {
         return handle.getKey();
     }
 }

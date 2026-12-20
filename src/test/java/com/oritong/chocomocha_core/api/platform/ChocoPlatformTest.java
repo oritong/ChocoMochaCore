@@ -17,10 +17,19 @@ class ChocoPlatformTest {
     }
 
     @Test
+    void discoversSpiPlatformAutomatically() {
+        ChocoPlatform.resetForTests();
+        assertFalse(ChocoPlatform.isBound());
+
+        PlatformServices resolved = ChocoPlatform.services();
+        assertTrue(ChocoPlatform.isBound());
+        assertEquals("NeoForge", resolved.loaderName());
+    }
+
+    @Test
     void bindsAndRejectsDuplicateBinding() {
         ChocoPlatform.resetForTests();
         assertFalse(ChocoPlatform.isBound());
-        assertThrows(IllegalStateException.class, ChocoPlatform::services);
 
         PlatformServices stub = new PlatformServices() {
             @Override

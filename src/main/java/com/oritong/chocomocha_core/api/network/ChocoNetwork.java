@@ -27,7 +27,7 @@ public final class ChocoNetwork {
         }
         synchronized (ChocoNetwork.class) {
             if (factory == null) {
-                factory = ServiceLoader.load(NetworkChannelFactory.class)
+                factory = ServiceLoader.load(NetworkChannelFactory.class, NetworkChannelFactory.class.getClassLoader())
                     .findFirst()
                     .orElseThrow(() -> new IllegalStateException("No NetworkChannelFactory implementation registered"));
             }
