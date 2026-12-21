@@ -1,4 +1,15 @@
 {
   "mod.chocomocha_core.name": "可可摩卡核心",
-  "tooltip.chocomocha_core.hold_shift": "按住 Shift 查看详情"
+  "tooltip.chocomocha_core.hold_shift": "按住 Shift 查看详情",
+  "gui.chocomocha_core.config.save": "保存并关闭",
+  "gui.chocomocha_core.config.reset": "恢复默认",
+  "gui.chocomocha_core.config.cancel": "取消",
+  "gui.chocomocha_core.config.done": "完成",
+  "gui.chocomocha_core.config.on": "开",
+  "gui.chocomocha_core.config.off": "关",
+  "gui.chocomocha_core.config.list_hint": "每行一项",
+  "gui.chocomocha_core.config.empty": "未找到可配置字段。",
+  "gui.chocomocha_core.config.invalid_integer": "%s 的整数无效：%s",
+  "gui.chocomocha_core.config.invalid_number": "%s 的值无效：%s",
+  "gui.chocomocha_core.config.save_failed": "保存配置失败：%s"
 }
