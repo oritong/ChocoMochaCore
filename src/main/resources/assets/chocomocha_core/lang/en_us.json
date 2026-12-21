@@ -1,4 +1,15 @@
 {
   "mod.chocomocha_core.name": "Choco Mocha Core",
-  "tooltip.chocomocha_core.hold_shift": "Hold Shift for details"
+  "tooltip.chocomocha_core.hold_shift": "Hold Shift for details",
+  "gui.chocomocha_core.config.save": "Save & Close",
+  "gui.chocomocha_core.config.reset": "Reset Defaults",
+  "gui.chocomocha_core.config.cancel": "Cancel",
+  "gui.chocomocha_core.config.done": "Done",
+  "gui.chocomocha_core.config.on": "ON",
+  "gui.chocomocha_core.config.off": "OFF",
+  "gui.chocomocha_core.config.list_hint": "One entry per line",
+  "gui.chocomocha_core.config.empty": "No configurable fields found.",
+  "gui.chocomocha_core.config.invalid_integer": "Invalid integer for %s: %s",
+  "gui.chocomocha_core.config.invalid_number": "Invalid value for %s: %s",
+  "gui.chocomocha_core.config.save_failed": "Failed to save config: %s"
 }

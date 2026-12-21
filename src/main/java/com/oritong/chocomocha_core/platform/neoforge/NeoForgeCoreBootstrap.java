@@ -1,10 +1,14 @@
 package com.oritong.chocomocha_core.platform.neoforge;
 
 import com.oritong.chocomocha_core.ChocoMochaCore;
+import net.minecraft.client.gui.screens.Screen;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.config.IConfigSpec;
 import net.neoforged.fml.config.ModConfig;
+import net.neoforged.fml.loading.FMLLoader;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,6 +17,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Consumer;
+import java.util.function.Function;
 
 /**
  * NeoForge bootstrap helper that binds child mod event buses and containers.
@@ -98,6 +103,20 @@ public final class NeoForgeCoreBootstrap {
         container.registerConfig(type, spec, fileName);
     }
 
+    /**
+     * Registers a mod configuration screen factory on the physical client.
+     * On dedicated servers this method returns immediately without loading client-only classes.
+     */
+    public static void registerConfigScreen(String modId, Function<Screen, Screen> screenFactory) {
+        requireModId(modId);
+        Objects.requireNonNull(screenFactory, "screenFactory must not be null");
+        if (FMLLoader.getDist() != Dist.CLIENT) {
+            return;
+        }
+        ModContainer container = requireContainer(modId);
+        NeoForgeClientConfigScreens.register(container, screenFactory);
+    }
+
     static void resetForTests(String modId) {
         synchronized (BUS_LOCK) {
             MOD_BUSES.remove(modId);
@@ -107,9 +126,24 @@ public final class NeoForgeCoreBootstrap {
     }
 
     private static ModContainer requireContainer(String modId) {
-        return modContainer(modId).orElseThrow(() -> new IllegalStateException(
-            "No NeoForge ModContainer bound for mod '" + modId
-                + "'. Call NeoForgeCoreBootstrap.registerMod(modId, modBus, container) during mod construction."
-        ));
+        requireModId(modId);
+        return modContainer(modId)
+            .or(() -> {
+                ModList modList = ModList.get();
+                if (modList == null) {
+                    return Optional.empty();
+                }
+                return modList.getModContainerById(modId).map(c -> (ModContainer) c);
+            })
+            .orElseThrow(() -> new IllegalStateException(
+                "No NeoForge ModContainer bound for mod '" + modId
+                    + "'. Call NeoForgeCoreBootstrap.registerMod(modId, modBus, container) during mod construction."
+            ));
+    }
+
+    private static void requireModId(String modId) {
+        if (modId == null || modId.isBlank()) {
+            throw new IllegalArgumentException("modId must not be blank");
+        }
     }
 }

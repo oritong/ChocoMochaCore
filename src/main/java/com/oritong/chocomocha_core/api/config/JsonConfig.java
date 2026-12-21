@@ -50,6 +50,14 @@ public final class JsonConfig<T> implements ChocoConfig {
         return path;
     }
 
+    public Supplier<T> defaultFactory() {
+        return defaultFactory;
+    }
+
+    public T createDefault() {
+        return Objects.requireNonNull(defaultFactory.get(), "defaultFactory returned null");
+    }
+
     public synchronized T get() {
         if (value == null) {
             load();
